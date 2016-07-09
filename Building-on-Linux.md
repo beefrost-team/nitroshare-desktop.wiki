@@ -25,5 +25,5 @@ The instructions below apply to Ubuntu 14.04, 15.10, and 16.04. If your distribu
 
 ### Packaging
 
-Debian packaging for NitroShare can be found here:
+Debian packaging for NitroShare can be found here:  
 https://github.com/nitroshare/nitroshare-desktop-debian
