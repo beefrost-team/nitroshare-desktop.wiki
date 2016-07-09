@@ -11,7 +11,7 @@ In order to build NitroShare on any platform, you **must** have the following in
     - Microsoft Visual C++ 2013+
     - GCC 4.7+
     - Clang 3.1+
--[Qt 5.1+ (Qt 5.3+ required for building installers)
+- Qt 5.1+ (Qt 5.3+ required for building installers)
 
 If you want to include support for the new local HTTP API, you will also need the following:
 
