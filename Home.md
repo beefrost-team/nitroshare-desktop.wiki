@@ -6,12 +6,12 @@ This page contains information about how to build NitroShare from source, how th
 
 In order to build NitroShare on any platform, you **must** have the following installed:
 
-- [CMake 3.2.0+](https://cmake.org/download/)
+- CMake 3.2.0+
 - C++ compiler with support for C++11:
-    - [Microsoft Visual C++ 2013+](https://go.microsoft.com/fwlink/?linkid=691978)
-    - [GCC 4.7+](https://gcc.gnu.org/releases.html)
-    - [Clang 3.1+](http://llvm.org/releases/download.html)
-- [Qt 5.1+ (Qt 5.3+ required for building installers)](https://www.qt.io/download/)
+    - Microsoft Visual C++ 2013+
+    - GCC 4.7+
+    - Clang 3.1+
+-[Qt 5.1+ (Qt 5.3+ required for building installers)
 
 If you want to include support for the new local HTTP API, you will also need the following:
 
