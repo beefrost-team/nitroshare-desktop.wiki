@@ -1,3 +1,5 @@
+NitroShare can be built on OS X 10.7+.
+
 1. Download and install the following tools:
 
     - [Xcode](https://itunes.apple.com/ca/app/xcode/id497799835?mt=12)
@@ -15,3 +17,9 @@
 4. The NitroShare bundle will be in the `out/` directory and can be run with:
 
         open out/nitroshare.app
+
+### Building a DMG
+
+Run the following command to build a compressed disk image:
+
+    make dmg
