@@ -4,7 +4,7 @@ This page contains information about how to build NitroShare from source, how th
 
 ### Build Instructions
 
-- [[Windows a]]
+- [[Windows|a]]
 - [[OS X]]
 - [[Linux]]
 
