@@ -1,4 +1,4 @@
-NitroShare can be built on OS X 10.7+.
+NitroShare can be built on OS X 10.8+.
 
 1. Download and install the following tools:
 
