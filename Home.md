@@ -13,6 +13,10 @@ In order to build NitroShare on any platform, you **must** have the following in
     - Clang 3.1+
 - Qt 5.1+ (Qt 5.3+ required for building installers)
 
+If you want to include support for the new local HTTP API, you will also need the following:
+
+- [libQHttpEngine](https://github.com/nitroshare/qhttpengine)
+
 Instructions for building on each supported platform are provided below:
 
 - [[Building on Windows]]
