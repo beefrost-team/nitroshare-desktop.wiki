@@ -7,7 +7,7 @@ This page contains information about how to build NitroShare from source, how th
 In order to build NitroShare on any platform, you **must** have the following installed:
 
 - [CMake 3.2.0+](https://cmake.org/download/)
-- C++ compiler with support for C++11
+- C++ compiler with support for C++11:
     - [Microsoft Visual C++ 2013+](https://go.microsoft.com/fwlink/?linkid=691978)
     - [GCC 4.7+](https://gcc.gnu.org/releases.html)
     - [Clang 3.1+](http://llvm.org/releases/download.html)
