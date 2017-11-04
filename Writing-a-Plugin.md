@@ -105,3 +105,88 @@ The corresponding source file, `myplugin.cpp`, contains the following content:
         application->actionRegistry()->remove(mAction);
         delete mAction;
     }
+
+When the plugin is loaded, it initializes `mAction` and registers the action with the action registry. Likewise, when the plugin is unloaded, it removes the action from the registry.
+
+#### Action Code
+
+The files above reference a class named `ShowNameAction`. This header, `shownameaction.h`, is shown below:
+
+    #ifndef SHOWNAMEACTION_H
+    #define SHOWNAMEACTION_H
+
+    #include <nitroshare/action.h>
+
+    class Application;
+
+    class ShowNameAction : public Action
+    {
+        Q_OBJECT
+        Q_PROPERTY(bool ui READ ui)
+        Q_PROPERTY(QString title READ title)
+
+    public:
+
+        explicit ShowNameAction(Application *application);
+
+        virtual QString name() const;
+
+        bool ui() const;
+        QString title() const;
+
+    public slots:
+
+        virtual QVariant invoke(const QVariantMap &params = QVariantMap());
+
+    private:
+
+        Application *mApplication;
+    };
+
+    #endif // SHOWNAMEACTION_H
+
+There is a lot happening in this file:
+
+- Every action must derive from the `Action` class
+- The `name()` method returns the internal name used for the action
+- The `ui` property (and method) indicate that this is a graphical action and should be shown in the menu
+- The `title` property (and method) determine the text shown in the menu
+- The `invoke()` slot is called when the action is run (when the user clicks the menu item)
+
+The implementation file, `shownameaction.cpp` is shown below:
+
+    #include <QMessageBox>
+
+    #include <nitroshare/application.h>
+
+    #include "shownameaction.h"
+
+    ShowNameAction::ShowNameAction(Application *application)
+        : mApplication(application)
+    {
+    }
+
+    QString ShowNameAction::name() const
+    {
+        return tr("showname");
+    }
+
+    bool ShowNameAction::ui() const
+    {
+        return true;
+    }
+
+    QString ShowNameAction::title() const
+    {
+        return tr("Show device name...");
+    }
+
+    QVariant ShowNameAction::invoke(const QVariantMap &params)
+    {
+        QMessageBox::information(
+            nullptr,
+            tr("Information"),
+            tr("Device name: %1").arg(mApplication->deviceName())
+        );
+        return true;
+    }
